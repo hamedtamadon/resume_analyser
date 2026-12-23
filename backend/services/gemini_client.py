@@ -2,7 +2,7 @@ import os
 
 import google.generativeai as genai
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 PING_PROMPT = "Reply with a short, friendly one-sentence greeting confirming you are reachable."
 
 
